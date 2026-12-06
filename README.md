@@ -1,21 +1,97 @@
-<h1 align="center">Hi 👋, I'm Suranga Prabash</h1>
-<h3 align="center">A passionate Fullstack Developer from Sri Lanka</h3>
+# 👋 Hi, I'm Suranga Prabash
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=surangaprabash&label=Profile%20views&color=0e75b6&style=flat" alt="surangaprabash" /> </p>
+### Software Developer | Web & Android Application Development
 
-- 🌱 I’m currently learning **Laravel, React, Android Studio, Flutter, Kotlin, java**
+I'm a Software Technology graduate from Sri Lanka who enjoys turning ideas into practical software products. I build web applications, Android apps, and small independent projects while continuously exploring new technologies.
 
-- 📫 How to reach me **surangaprabash1999@gmail.com**
+I believe in learning by building, solving real-world problems, and improving with every project.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/surangaprabash" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="surangaprabash" height="30" width="40" /></a>
-<a href="https://fb.com/100011414697989" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="100011414697989" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+### 🚀 About Me
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=surangaprabash&show_icons=true&locale=en&layout=compact" alt="surangaprabash" /></p>
+- 🎓 BICT (Hons) in Software Technology — South Eastern University of Sri Lanka
+- 💼 Completed a 6-month Software Engineering Internship at Aethria Solutions
+- 🌐 Interested in Full-Stack & Backend Development
+- 📱 Experienced in building Android applications
+- 🎮 Exploring game development and interactive experiences
+- 🛠️ Enjoy building and publishing my own software projects
+- 🌱 Always learning and experimenting with new technologies
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=surangaprabash&show_icons=true&locale=en" alt="surangaprabash" /></p>
+---
+
+### 💻 Tech Stack
+
+**Languages**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,php,js,python,dart,c](https://skillicons.dev/icons?i=java,php,js,python,dart,c)" />
+\</p>
+
+**Frameworks & Development**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=laravel,react,nextjs,flutter,androidstudio,bootstrap,tailwind](https://skillicons.dev/icons?i=laravel,react,nextjs,flutter,androidstudio,bootstrap,tailwind)" />
+\</p>
+
+**Databases & Backend Services**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,sqlite,firebase](https://skillicons.dev/icons?i=mysql,mongodb,sqlite,firebase)" />
+\</p>
+
+**Tools & Platforms**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,azure,aws,docker,postman,linux,vscode,figma](https://skillicons.dev/icons?i=git,github,azure,aws,docker,postman,linux,vscode,figma)" />
+\</p>
+
+---
+
+### 🛠️ What I Work On
+
+- **Web Development:** Building backend systems, REST APIs, and responsive web applications.
+- **Android Development:** Developing mobile applications using Java and Flutter.
+- **DevOps & Deployment:** Working with Git workflows, Azure DevOps CI/CD pipelines, and AWS deployment.
+- **Game Development:** Exploring 2D game development and interactive applications.
+
+---
+
+### 🌟 Featured Projects
+
+| Project             | Description                                                      |
+| ------------------- | ---------------------------------------------------------------- |
+| 🎮 Gloopy           | A 2D adventure game featuring a jelly-like character.            |
+| 📱 Safe Click       | An Android app that helps users check links before opening them. |
+| 🌐 Netzy            | An Android utility designed to keep internet connections active. |
+| 🎨 My Coloring Book | A simple coloring and drawing application.                       |
+
+Explore more projects on my [GitHub repositories](https://github.com/surangaprabash?tab=repositories).
+
+---
+
+### 📊 GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=surangaprabash&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=surangaprabash\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=surangaprabash&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=surangaprabash\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=surangaprabash&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=surangaprabash\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+### 🤝 Let's Connect
+
+\<p align="left">
+&#x20; \<a href="[https://linkedin.com/in/surangaprabash](https://linkedin.com/in/surangaprabash)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:surangaprabash1999\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/surangaprabash](https://github.com/surangaprabash)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">   \<i>"Build. Learn. Improve. Repeat."\</i> \</p>
