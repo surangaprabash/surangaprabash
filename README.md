@@ -39,13 +39,13 @@ I'm a **Software Technology graduate from Sri Lanka** who enjoys turning ideas i
 **Frameworks & Development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=laravel,react,flutter,androidstudio,bootstrap,tailwind" alt="Frameworks" />
+  <img src="https://skillicons.dev/icons?i=laravel,flutter,androidstudio,react,nextjs,bootstrap,tailwind" alt="Frameworks" />
 </p>
 
 **Databases & Backend Services**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,firebase" alt="Databases" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongo,firebase" alt="Databases" />
 </p>
 
 **Tools & Platforms**
@@ -71,10 +71,10 @@ I'm a **Software Technology graduate from Sri Lanka** who enjoys turning ideas i
 
 | Project | Description | Links |
 |---------|-------------|-------|
-| 🎮 **Gloopy** | A 2D adventure game featuring a jelly-like character | [GitHub](https://github.com/surangaprabash/REPO-NAME) · [Play Store](https://play.google.com/store/apps/details?id=PACKAGE-ID) |
-| 📱 **Safe Click** | An Android app that helps you check links before opening them | [GitHub](https://github.com/surangaprabash/REPO-NAME) · [Play Store](https://play.google.com/store/apps/details?id=PACKAGE-ID) |
-| 🌐 **Netzy** | An Android utility designed to keep internet connections active | [GitHub](https://github.com/surangaprabash/REPO-NAME) · [Play Store](https://play.google.com/store/apps/details?id=PACKAGE-ID) |
-| 🎨 **My Coloring Book** | A simple, fun coloring and drawing app | [GitHub](https://github.com/surangaprabash/REPO-NAME) · [Play Store](https://play.google.com/store/apps/details?id=PACKAGE-ID) |
+| 🌐 **Web Browser** | An Android light weight Web Browser | [Play Store](https://play.google.com/store/apps/details?id=suranga.ffredem) |
+| 🎮 **Gloopy** | A 2D adventure game featuring a jelly-like character | [Play Store](https://play.google.com/store/apps/details?id=com.fuisto.gloopy) |
+| 📱 **Safe Click** | An Android app that helps you check links before opening them | [Play Store](https://play.google.com/store/apps/details?id=com.fuisto.safeclick) |
+| 🎨 **My Coloring Book** | A simple, fun coloring and drawing app | [Play Store](https://play.google.com/store/apps/details?id=suranga.apps.mycolorbook) |
 
 ➡️ More on my [GitHub repositories](https://github.com/surangaprabash?tab=repositories).
 
@@ -101,7 +101,7 @@ I'm a **Software Technology graduate from Sri Lanka** who enjoys turning ideas i
   <a href="https://linkedin.com/in/surangaprabash">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:surangaprabash1999@gmail.com">
+  <a href="mailto:srngprabash@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/surangaprabash">
