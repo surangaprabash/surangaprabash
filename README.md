@@ -1,97 +1,114 @@
-# 👋 Hi, I'm Suranga Prabash
+<!-- ===================== BANNER ===================== -->
+<div align="center">
 
-### Software Developer | Web & Android Application Development
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Suranga%20Prabash&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Software%20Developer%20%7C%20Web%20%E2%80%A2%20Android%20%E2%80%A2%20Game%20Development&descAlignY=60&descSize=17" alt="Suranga Prabash banner" />
 
-I'm a Software Technology graduate from Sri Lanka who enjoys turning ideas into practical software products. I build web applications, Android apps, and small independent projects while continuously exploring new technologies.
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=620&lines=Building+web+apps+with+Laravel+%26+React;Shipping+Android+apps+to+Google+Play;Making+games+and+interactive+experiences;Learn.+Build.+Improve.+Repeat." alt="Typing animation" />
+</a>
 
-I believe in learning by building, solving real-world problems, and improving with every project.
+<br/>
 
----
+<img src="https://komarev.com/ghpvc/?username=surangaprabash&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 
-### 🚀 About Me
-
-- 🎓 BICT (Hons) in Software Technology — South Eastern University of Sri Lanka
-- 💼 Completed a 6-month Software Engineering Internship at Aethria Solutions
-- 🌐 Interested in Full-Stack & Backend Development
-- 📱 Experienced in building Android applications
-- 🎮 Exploring game development and interactive experiences
-- 🛠️ Enjoy building and publishing my own software projects
-- 🌱 Always learning and experimenting with new technologies
+</div>
 
 ---
 
-### 💻 Tech Stack
+## 👋 About Me
+
+I'm a **Software Technology graduate from Sri Lanka** who enjoys turning ideas into practical software products. I build web applications, Android apps and small independent projects, and I learn best by building real things and shipping them.
+
+- 🎓 **BICT (Hons) in Software Technology**, South Eastern University of Sri Lanka
+- 💼 Completed a **6-month Software Engineering internship** at **Aethria Solutions**
+- 🌐 Focused on **full-stack and backend development** with Laravel and modern frontend tools
+- 📱 Building and **publishing Android apps** on Google Play
+- 🎮 Exploring **2D game development** and interactive experiences
+- 🚀 Comfortable with **Git workflows, CI/CD (Azure DevOps) and AWS deployment**
+
+---
+
+## 💻 Tech Stack
 
 **Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,php,js,python,dart,c](https://skillicons.dev/icons?i=java,php,js,python,dart,c)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=java,php,js,dart" alt="Languages" />
+</p>
 
 **Frameworks & Development**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=laravel,react,nextjs,flutter,androidstudio,bootstrap,tailwind](https://skillicons.dev/icons?i=laravel,react,nextjs,flutter,androidstudio,bootstrap,tailwind)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=laravel,react,flutter,androidstudio,bootstrap,tailwind" alt="Frameworks" />
+</p>
 
 **Databases & Backend Services**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,sqlite,firebase](https://skillicons.dev/icons?i=mysql,mongodb,sqlite,firebase)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,firebase" alt="Databases" />
+</p>
 
 **Tools & Platforms**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,azure,aws,docker,postman,linux,vscode,figma](https://skillicons.dev/icons?i=git,github,azure,aws,docker,postman,linux,vscode,figma)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,azure,aws,postman,linux,vscode,figma" alt="Tools" />
+</p>
 
 ---
 
-### 🛠️ What I Work On
+## 🛠️ What I Work On
 
-- **Web Development:** Building backend systems, REST APIs, and responsive web applications.
-- **Android Development:** Developing mobile applications using Java and Flutter.
-- **DevOps & Deployment:** Working with Git workflows, Azure DevOps CI/CD pipelines, and AWS deployment.
-- **Game Development:** Exploring 2D game development and interactive applications.
-
----
-
-### 🌟 Featured Projects
-
-| Project             | Description                                                      |
-| ------------------- | ---------------------------------------------------------------- |
-| 🎮 Gloopy           | A 2D adventure game featuring a jelly-like character.            |
-| 📱 Safe Click       | An Android app that helps users check links before opening them. |
-| 🌐 Netzy            | An Android utility designed to keep internet connections active. |
-| 🎨 My Coloring Book | A simple coloring and drawing application.                       |
-
-Explore more projects on my [GitHub repositories](https://github.com/surangaprabash?tab=repositories).
+| Area | What I do |
+|------|-----------|
+| 🌐 **Web Development** | Backend systems, REST APIs and responsive web apps with Laravel and React |
+| 📱 **Android Development** | Native Android with Java and cross-platform apps with Flutter |
+| ⚙️ **DevOps & Deployment** | Git workflows, Azure DevOps CI/CD pipelines, AWS deployment |
+| 🎮 **Game Development** | 2D games and interactive applications |
 
 ---
 
-### 📊 GitHub Statistics
+## 🌟 Featured Projects
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=surangaprabash&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=surangaprabash\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=surangaprabash&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=surangaprabash\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+| Project | Description | Links |
+|---------|-------------|-------|
+| 🎮 **Gloopy** | A 2D adventure game featuring a jelly-like character | [GitHub](https://github.com/surangaprabash/REPO-NAME) · [Play Store](https://play.google.com/store/apps/details?id=PACKAGE-ID) |
+| 📱 **Safe Click** | An Android app that helps you check links before opening them | [GitHub](https://github.com/surangaprabash/REPO-NAME) · [Play Store](https://play.google.com/store/apps/details?id=PACKAGE-ID) |
+| 🌐 **Netzy** | An Android utility designed to keep internet connections active | [GitHub](https://github.com/surangaprabash/REPO-NAME) · [Play Store](https://play.google.com/store/apps/details?id=PACKAGE-ID) |
+| 🎨 **My Coloring Book** | A simple, fun coloring and drawing app | [GitHub](https://github.com/surangaprabash/REPO-NAME) · [Play Store](https://play.google.com/store/apps/details?id=PACKAGE-ID) |
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=surangaprabash&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=surangaprabash\&theme=tokyonight\&hide_border=true)" /> \</p>
-
----
-
-### 🤝 Let's Connect
-
-\<p align="left">
-&#x20; \<a href="[https://linkedin.com/in/surangaprabash](https://linkedin.com/in/surangaprabash)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:surangaprabash1999\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/surangaprabash](https://github.com/surangaprabash)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-\</p>
+➡️ More on my [GitHub repositories](https://github.com/surangaprabash?tab=repositories).
 
 ---
 
-\<p align="center">   \<i>"Build. Learn. Improve. Repeat."\</i> \</p>
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=surangaprabash&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=surangaprabash&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=surangaprabash&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://linkedin.com/in/surangaprabash">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:surangaprabash1999@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/surangaprabash">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
+
+<p align="center"><i>"Build. Learn. Improve. Repeat."</i></p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%" alt="footer" />
